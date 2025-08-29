@@ -1,0 +1,9 @@
+.ant-layout,
+.ant-layout-content,
+.ant-layout-footer {
+  transition: none !important;
+}
+
+.ant-layout-sider {
+  transition: width 0.2s ease-in-out !important; /* keep sidebar animation */
+}
